@@ -1,0 +1,4 @@
+LUNARA — Demonstração de joalheria
+Abra index.html no navegador. Para publicar, envie todos os arquivos à hospedagem estática.
+Configure WHATSAPP no início de script.js com o número comercial, incluindo 55 e DDD, sem símbolos. Sem configuração, os botões exibem a mensagem demonstrativa e não enviam para terceiros.
+Produtos, preços, marca e ilustrações SVG são fictícios. Substitua pelas fotos, especificações e preços reais antes de publicar. Favoritos são salvos localmente. Não há checkout nem coleta de dados.
